@@ -1,3 +1,3 @@
-# Usage
+# Rotate A Cow
 
-python3 rotate_a_cow.py
+!(A rotating cow)[https://i.imgur.com/3zJU1lD.gif]
